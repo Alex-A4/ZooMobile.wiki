@@ -1,5 +1,3 @@
-Welcome to the ZooMobile wiki!
-
 Туториал по языку Dart https://dart.dev/guides/language/language-tour
 Что-то попробовать написать на языке можно с использованием онлайн компилятор https://dartpad.dartlang.org/
 (не пишите что-то на Flutter, туда нельзя делать импорт сторонних библиотек, только те, что присутствуют в самом Dart'e)
